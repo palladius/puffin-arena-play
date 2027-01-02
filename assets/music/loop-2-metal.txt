@@ -1,0 +1,13 @@
+Arena Loop 2 (Bright Metal)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Instrumental Metal · GHI #56
+Seamless loop: beat-aligned 4-bar phrases (scripts/music/loop_seam.py), seam checked by Gemini (no discontinuity heard).
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Instrumental only, NO vocals, no voices, no choir. A steady, seamless background loop for a family video game: bright, heroic heavy metal at exactly 150 BPM in 4/4, D major, chugging downtuned rhythm guitars, galloping double-kick drums, twin harmony guitar melody, energetic but not dark or scary. Constant energy from start to end: no intro, no fade-in, no ending, no fade-out, no breakdown; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[[B1]]
+[[A2]]
+[[B3]]

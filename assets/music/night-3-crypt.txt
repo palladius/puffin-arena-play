@@ -1,0 +1,35 @@
+Notte: Il Castello Buio
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-4 (take 6) · Genre: Dark Ambient (kids) · GHI #56
+🌙 Night bed (Giorno/Notte): prompt passed the kids-game-designer + Sèby-6 critic (not too scary); Gemini listen: no vocals, no words, no screams; seam: no discontinuity heard.
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Mysterious cartoon castle night bed at 66 BPM in 4/4, A minor: a slow pipe-organ chord pad, a soft plucked upright bass like a calm heartbeat, a harpsichord playing a short sneaky motif, wind howling softly in the towers (a soft ghostly "ooo" in the wind, not a person), a far-away clock ticking with the beat, a bouncy bassoon and a toy celesta adding a cheeky cartoon touch, a bat flutter now and then. Instrumental only: NO singing, NO lyrics, NO intelligible words, NO screams, NO shrieks, no jump-scare hits. Spooky-fun Halloween night music for a family video game for kids aged 6 to 8, like a cartoon haunted-mansion level (Scooby-Doo, Luigi's Mansion), mysterious and a little bit scary but playful, never real horror. Steady and seamless from start to end: no intro, no fade-in, no ending, no fade-out, no big build-up; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+# Castle Night
+> This is a purely instrumental cartoon haunted-mansion background track composed in A minor at 66 BPM, featuring no vocals. The arrangement creates a mysterious, spooky-fun atmosphere with a slow pipe-organ chord pad, a soft plucked upright bass walking like a calm heartbeat, and a delicate harpsichord delivering sneaky melodic motifs. A bouncy staccato bassoon, a bright toy celesta, a distant ticking clock percussion pulse, soft synthetic wind ambiance, and subtle bat flutter sound effects add playful cartoon texture. The track's structure remains exceptionally steady and seamless throughout, maintaining an even dynamic level designed for an infinite background loop. The production is clean, polished, and balanced, featuring a focused, centered mix with gentle room reverb that evokes a spooky castle hall while preserving crisp detail.
+> is_full_song: true
+> is_instrumental: true
+> duration_secs: 90
+> bpm: 66
+
+## A
+
+> A slow pipe-organ pad and a calm, plucked upright bass establish the steady pulse alongside a soft harpsichord motif and gentle clock-tick percussion.
+
+## B
+
+> Bouncy staccato bassoon lines enter to weave playful counter-melodies around a sparkling toy celesta, grounded by the steady walking bass.
+
+## A
+
+> The pipe organ and harpsichord return to the forefront with soft ambient wind textures, accompanied by delicate bat-flutter percussion accents.
+
+## B
+
+> The bassoon and celesta interact in a cheeky cartoon dialogue over the persistent clock tick and warm, plucked upright bass groove.
+
+## A
+
+> All layers lock into a unified, gentle groove as the organ and bass maintain the steady pulse, seamlessly ready to loop back to the start.

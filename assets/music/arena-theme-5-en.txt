@@ -1,0 +1,114 @@
+Three Against the Storm (Puffin Arena)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1 of 1) · GHI #49
+
+=== Lyria prompt + lyrics (critic-approved, 9.0/10) ===
+PROMPT (style, goes before lyrics):
+Symphonic melodic progressive metal anthem: full orchestra (strings, brass, timpani), huge mixed choir, heavy but melodic down-tuned guitars, double-kick drums, keyboards and piano. Clean, soaring, powerful male lead vocal (power-metal tenor, every word clearly enunciated, no growls, no screams), choir answers the call-and-response in brackets. Driving 4/4 at 140 BPM with syncopated progressive riffs and tempo/feel changes; bridge: sudden shift to a dreamy odd-meter (7/8) piano-and-strings interlude; fast neoclassical guitar solo; final chorus one key up. Epic, uplifting, hopeful, family-friendly, major-key chorus. About 3 minutes. Sung in English; the three names are Italian. Pronunciation: "Àle" is an Italian name said "AH-leh" (two syllables, NOT the English word "ale"); "Sèby" is "SEH-bee"; "Papìno" is "pah-PEE-no". Lyrics:
+
+[Intro - orchestra swells, timpani, choir chanting]
+Àle! Sèby! Papìno!
+Rise together! Rise!
+
+[Verse 1]
+When the screen lights up and the thunder starts to roll,
+three brave hearts are beating with a single soul,
+monsters made of mischief marching down the hall,
+we don't fight with anger, we just stand up tall!
+
+[Pre-Chorus]
+If I stumble, brother, will you hold my hand?
+(I will hold your hand!)
+Side by side together, this is where we stand!
+
+[Chorus - full choir and orchestra]
+Àle, Sèby and Papìno, rising through the storm!
+Three against the darkness, one heart keeps us warm!
+When we lose, we smile; when we win, we share,
+Àle, Sèby and Papìno, courage everywhere!
+
+[Verse 2]
+Àle, the big brother, guards the little one,
+Sèby finds the secret path when hope seems gone,
+Dad Papìno charges, laughter in his eyes,
+every silly monster pops in rainbow skies!
+
+[Pre-Chorus 2]
+Losing isn't failing if you learn and grow,
+(Learn and grow!)
+Shake their hand and smile, then up again we go!
+
+[Chorus]
+Àle, Sèby and Papìno, rising through the storm!
+Three against the darkness, one heart keeps us warm!
+When we lose, we smile; when we win, we share,
+Àle, Sèby and Papìno, courage everywhere!
+
+[Bridge - dreamy odd-meter 7/8 interlude, piano and strings, softer]
+When the game is over and the screens go dark,
+real adventures call us out into the park,
+hand in hand, the three of us, we run, we fly,
+family's the greatest quest beneath the sky!
+
+[Guitar Solo - fast neoclassical shred over orchestra, back to 4/4]
+
+[Choir Breakdown - half-time, a cappella then full band]
+Àle! (Àle!) Sèby! (Sèby!) Papìno! (Papìno!)
+Stronger together in the Puffin Arena!
+
+[Final Chorus - key change up, everything at full power]
+Àle, Sèby and Papìno, rising through the storm!
+Three against the darkness, one heart keeps us warm!
+When we lose, we smile; when we win, we share,
+Àle, Sèby and Papìno, courage everywhere!
+
+[Outro - orchestra fades to solo piano]
+Three hearts, one song... in the Arena.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Ah-leh! Seh-bee! Pah-pee-no!
+[:] Rise together! Rise!
+[[B1]]
+[:] When the screen lights up and the thunder starts to roll,
+[:] Three brave hearts are beating with a single soul,
+[:] Monsters made of mischief marching down the hall,
+[:] We don't fight with anger, we just stand up tall!
+[[C2]]
+[:] If I stumble, brother, will you hold my hand?
+[:] (I will hold your hand!)
+[:] Side by side together, this is where we stand!
+[[D3]]
+[:] Ah-leh, Seh-bee and Pah-pee-no, rising through the storm!
+[:] Three against the darkness, one heart keeps us warm!
+[:] When we lose, we smile; when we win, we share,
+[:] Ah-leh, Seh-bee and Pah-pee-no, courage everywhere!
+[[B4]]
+[:] Ah-leh, the big brother, guards the little one,
+[:] Seh-bee finds the secret path when hope seems gone,
+[:] Dad Pah-pee-no charges, laughter in his eyes,
+[:] Every silly monster pops in rainbow skies!
+[[C5]]
+[:] Losing isn't failing if you learn and grow,
+[:] (Learn and grow!)
+[:] Shake their hand and smile, then up again we go!
+[[D6]]
+[:] Ah-leh, Seh-bee and Pah-pee-no, rising through the storm!
+[:] Three against the darkness, one heart keeps us warm!
+[:] When we lose, we smile; when we win, we share,
+[:] Ah-leh, Seh-bee and Pah-pee-no, courage everywhere!
+[[E7]]
+[:] When the game is over and the screens go dark,
+[:] Real adventures call us out into the park,
+[:] Hand in hand, the three of us, we run, we fly,
+[:] Family's the greatest quest beneath the sky!
+[[F8]]
+[[C9]]
+[:] Ah-leh! (Ah-leh!) Seh-bee! (Seh-bee!) Pah-pee-no! (Pah-pee-no!)
+[:] Stronger together in the Puffin Arena!
+[[D10]]
+[:] Ah-leh, Seh-bee and Pah-pee-no, rising through the storm!
+[:] Three against the darkness, one heart keeps us warm!
+[:] When we lose, we smile; when we win, we share,
+[:] Ah-leh, Seh-bee and Pah-pee-no, courage everywhere!
+[[G11]]
+[:] Three hearts, one song... in the Arena.

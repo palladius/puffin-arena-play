@@ -1,0 +1,36 @@
+Notte: La Casa che Scricchiola
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-4 (take 2) · Genre: Dark Ambient (kids) · GHI #56
+🌙 Night bed (Giorno/Notte): prompt passed the kids-game-designer + Sèby-6 critic (not too scary); Gemini listen: no vocals, no words, no screams; seam: no discontinuity heard.
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Spooky-cute night bed at a slow 60 BPM in 4/4, D minor: a soft, gentle heartbeat-like pulse on a low muffled drum (thump-thump, one per beat), a deep warm drone underneath, a detuned music-box melody that plays a short creepy-cute lullaby phrase every few bars, creaky wooden floor and door sounds far away, gentle wind through a window that sometimes sounds like a faint ghostly "shhh" (wind, not a person), a sneaky pizzicato tiptoe bassline and a goofy muted xylophone ("skeleton bones") answering the music box. Instrumental only: NO singing, NO lyrics, NO intelligible words, NO screams, NO shrieks, no jump-scare hits. Spooky-fun Halloween night music for a family video game for kids aged 6 to 8, like a cartoon haunted-mansion level (Scooby-Doo, Luigi's Mansion), mysterious and a little bit scary but playful, never real horror. Steady and seamless from start to end: no intro, no fade-in, no ending, no fade-out, no big build-up; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+# Haunted Nursery
+> This is a whimsical and mysterious instrumental cartoon soundtrack piece composed in D minor at a slow 60 BPM in 4/4 time, featuring no vocals. Designed as a seamless background loop for a family-friendly haunted video game, the arrangement centers on a soft, muffled heartbeat-like drum pulse and a deep, warm ambient drone. Playful melodic elements include a detuned music-box lullaby phrase answered by muted xylophone skeleton clicks and sneaky pizzicato upright bass tiptoes. Atmospheric textures such as distant creaking floorboards, faint rusty door hinges, and soft whistling window wind provide an eerie yet gentle storybook ambiance. The piece maintains a perfectly steady dynamic level with no build-ups, sudden drops, or harsh hits, maintaining a seamless loopable flow. The production is clean, polished, and balanced, with a focused, centered mix and warm, spacious reverb on the melodic percussion and ambient effects.
+> is_full_song: true
+> is_instrumental: true
+> mosic: 4.5
+> duration_secs: 90
+> bpm: 60
+
+## A
+
+> The steady, muffled heartbeat drum pulse and deep warm drone establish the slow 60 BPM rhythm alongside subtle pizzicato upright bass tiptoes and distant creaking floorboards.
+
+## B
+
+> A detuned music box introduces a fragile, creepy-cute lullaby motif, playfully echoed and answered by dry, muted xylophone taps and soft whistling window wind.
+
+## A
+
+> The gentle heartbeat pulse and sneakily walking pizzicato bass carry the groove as distant wooden door creaks and wind textures drift across the low drone.
+
+## B
+
+> The detuned music box and skeleton-bone xylophone reprise their playful call-and-response lullaby figures over the continuous low pulse and warm drone.
+
+## A
+
+> The arrangement continues its hypnotic, loopable groove with the soft heartbeat kick, tiptoe bass, and subtle atmospheric textures seamlessly leading back into the beginning.

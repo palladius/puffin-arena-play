@@ -1,0 +1,105 @@
+Àle, Sèby e Papìno (Sigla Puffin Arena)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 · GHI #49 · v3 take: 'stelle filanti' instead of 'coriandoli' (Lyria kept singing corian-DO-li)
+
+=== Lyria prompt + lyrics (critic-approved 9.1/10; verse-1 line: stelle filanti) ===
+PROMPT (style, goes before lyrics):
+Italian 1980s/1990s Saturday-morning cartoon theme song (sigla dei cartoni animati) that bursts into energetic pop-rock. Intro: bright retro synth brass fanfare, glockenspiel and a children's choir shouting the names; then distorted electric rock guitars, punchy live drums, driving bass. 150 BPM, major key, sing-along. Clear, enthusiastic Italian male lead vocal (theme-song singer), children's choir doubling the chorus and shouting the call-and-response in brackets. Short melodic guitar solo, final chorus one key up. About 2 minutes 45 seconds. Family-friendly. Sung entirely in Italian with Italian pronunciation: "Àle" is A-le (two syllables, stress on the A, NOT English "ale"), "Sèby" is SE-bi, "Papìno" is pa-PI-no, and "stelle filanti" is STEL-le fi-LAN-ti. Lyrics:
+
+[Intro - synth fanfare, children's choir shouting]
+Tre, due, uno... via!
+Àle! Sèby! Papìno!
+
+[Verse 1]
+Sul divano c'è un'arena, tre joystick e una missione,
+arrivano i mostri buffi, parte la competizione!
+Ogni mostro fa uno scoppio: stelle filanti a volontà,
+chi è caduto si rialza, e la paura passerà!
+
+[Pre-Chorus]
+E se cadi giù, ti do la mano (la mano!),
+insieme si arriva più lontano!
+
+[Chorus - full rock band, children's choir]
+Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+Se si vince o se si perde, un abbraccio arriverà,
+Àle, Sèby e Papìno: con coraggio e lealtà!
+
+[Verse 2]
+Àle è il grande fratellone, sempre pronto a dare aiuto,
+Sèby è piccolo ma tosto, non si arrende in un minuto,
+e Papìno ride e salta, fa il buffone col mantello,
+e se poi Re Grunt ci batte: "Che partita, è stato bello!"
+
+[Pre-Chorus 2]
+E se perdi, va bene lo stesso (lo stesso!),
+un respiro e si riparte adesso!
+
+[Chorus]
+Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+Se si vince o se si perde, un abbraccio arriverà,
+Àle, Sèby e Papìno: con coraggio e lealtà!
+
+[Bridge - half-time, softer, then building]
+E quando il gioco è finito e si spegne la tivù,
+la vera avventura è fuori: un pallone e il cielo blu!
+Corri, salta, ridi forte, questa sì che è vita vera,
+la squadra resta unita da mattina fino a sera!
+
+[Guitar Solo - melodic, cartoon-hero rock]
+
+[Final Chorus - key change up, everybody sings]
+Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+Se si vince o se si perde, un abbraccio arriverà,
+Àle, Sèby e Papìno: con coraggio e lealtà!
+
+[Outro - children's choir shouting, last power chord]
+Àle! Sèby! Papìno!
+Puffin Arena... VIA!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Tre, due, uno... via!
+[:] Àle! Sèby! Papìno!
+[[B1]]
+[:] Sul divano c'è un'arena, tre joystick e una missione,
+[:] arrivano i mostri buffi, parte la competizione!
+[:] Ogni mostro fa uno scoppio: stelle filanti a volontà,
+[:] chi è caduto si rialza, e la paura passerà!
+[[C2]]
+[:] E se cadi giù, ti do la mano (la mano!),
+[:] insieme si arriva più lontano!
+[[D3]]
+[:] Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+[:] Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+[:] Se si vince o se si perde, un abbraccio arriverà,
+[:] Àle, Sèby e Papìno: con coraggio e lealtà!
+[[B4]]
+[:] Àle è il grande fratellone, sempre pronto a dare aiuto,
+[:] Sèby è piccolo ma tosto, non si arrende in un minuto,
+[:] e Papìno ride e salta, fa il buffone col mantello,
+[:] e se poi Re Grunt ci batte: 'Che partita, è stato bello!'
+[[C5]]
+[:] E se perdi, va bene lo stesso (lo stesso!),
+[:] un respiro e si riparte adesso!
+[[D6]]
+[:] Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+[:] Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+[:] Se si vince o se si perde, un abbraccio arriverà,
+[:] Àle, Sèby e Papìno: con coraggio e lealtà!
+[[E7]]
+[:] E quando il gioco è finito e si spegne la tivù,
+[:] la vera avventura è fuori: un pallone e il cielo blu!
+[:] Corri, salta, ridi forte, questa sì che è vita vera,
+[:] la squadra resta unita da mattina fino a sera!
+[[F8]]
+[[D9]]
+[:] Àle, Sèby e Papìno (oh-oh!), la nostra squadra è pronta già!
+[:] Dentro la Puffin Arena (oh-oh!) nessuno indietro resterà!
+[:] Se si vince o se si perde, un abbraccio arriverà,
+[:] Àle, Sèby e Papìno: con coraggio e lealtà!
+[[G10]]
+[:] Àle! Sèby! Papìno!
+[:] Puffin Arena... VIA!

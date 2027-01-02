@@ -1,0 +1,33 @@
+{
+  "name": "Puffin Arena",
+  "version": "1.16.18",
+  "codename": "Tablet leggero",
+  "commit": "d3062d6",
+  "commit_subject": "🔖 v1.16.18 Tablet leggero (ZüriMaps low-tier thinning)",
+  "commit_author_time": "2027-01-02T16:13:24+01:00",
+  "tag": "v1.16.18",
+  "built_at": "2027-01-02T15:16:17.494Z",
+  "built_on": "pupurabbux",
+  "tests": {
+    "passed": 1171,
+    "skipped": 1,
+    "total": 1172
+  },
+  "offline": {
+    "files": 334,
+    "megabytes": 94.4,
+    "cache": "puffin-v1.16.18-d3062d6"
+  },
+  "content": {
+    "models_3d": 82,
+    "voice_clips": 104,
+    "worlds": 10
+  },
+  "rocambolesco": {
+    "marshmallow_height_m": 12,
+    "soccia_quotient": "💯",
+    "bugs_fixed_by_ai_today": "tanti",
+    "coffee_status": "☕☕☕"
+  },
+  "play": "https://palladius.github.io/puffin-arena-play/"
+}

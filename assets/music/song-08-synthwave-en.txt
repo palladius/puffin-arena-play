@@ -1,0 +1,94 @@
+Neon Night Run
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Synthwave · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 8.9/10) ===
+PROMPT (style, goes before lyrics):
+1980s synthwave / outrun (The Midnight, Kavinsky, FM-84 style): pulsing analog synth bass arpeggios, lush polysynth pads, gated-reverb snare, LinnDrum beat, a soaring saxophone, shimmering electric guitar, 118 BPM, bittersweet but warm major key, cinematic night-drive mood. Warm, clear male lead vocal in English with dreamy backing vocals on the words in parentheses. Saxophone solo, then a synth lead. About 2 minutes 50 seconds. Family-friendly. The three names are Italian: "Àle" is two syllables AH-leh (stress on AH, never the English word "ale"), "Sèby" is SEH-bee (stress on SEH), "Papìno" is pah-PEE-noh (stress on PEE).
+
+[Intro - arpeggio and pads]
+(Neon... night... run...)
+
+[Verse 1]
+City lights are glowing purple and the moon is riding high,
+the night tram hums along the rails beneath an electric sky;
+three heroes in the window seat, our pockets full of stars,
+the monsters chase us down the street in rainbow-coloured cars.
+
+[Pre-Chorus]
+Faster, faster through the neon, hold on tight and don't let go...
+
+[Chorus]
+Àle, Sèby, Papìno, on a neon night run!
+Racing through the city lights till the morning sun!
+If the dark gets kind of scary, just look who's by your side:
+three hearts beating like a drum on the neon ride!
+
+[Verse 2]
+Àle's got his laser sword, it's flashing like a star,
+Sèby rings the tram bell, ding-ding, we never go too far,
+Papìno yawns a giant yawn: "Just one more level, then bed!"
+The sleepy monsters pop in sparkles, rainbows overhead.
+
+[Pre-Chorus]
+Faster, faster through the neon, hold on tight and don't let go...
+
+[Chorus]
+Àle, Sèby, Papìno, on a neon night run!
+Racing through the city lights till the morning sun!
+If the dark gets kind of scary, just look who's by your side:
+three hearts beating like a drum on the neon ride!
+
+[Bridge - soft, pads only]
+The night is never scary when you're not alone,
+every little streetlight is leading us back home.
+
+[Saxophone Solo]
+
+[Final Chorus]
+Àle, Sèby, Papìno, on a neon night run!
+Racing through the city lights till the morning sun!
+If the dark gets kind of scary, just look who's by your side:
+three hearts beating like a drum on the neon ride!
+
+[Outro - whispered, fading arpeggio]
+One more level... then bed.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] (Neon... night... run...)
+[[B1]]
+[:] City lights are glowing purple and the moon is riding high,
+[:] The night tram hums along the rails beneath an electric sky;
+[:] Three heroes in the window seat, our pockets full of stars,
+[:] The monsters chase us down the street in rainbow-coloured cars.
+[[C2]]
+[:] Faster, faster through the neon, hold on tight and don't let go...
+[[D3]]
+[:] Ah-leh, Seh-bee, Pah-pee-noh, on a neon night run!
+[:] Racing through the city lights till the morning sun!
+[:] If the dark gets kind of scary, just look who's by your side:
+[:] Three hearts beating like a drum on the neon ride!
+[[B4]]
+[:] Ah-leh's got his laser sword, it's flashing like a star,
+[:] Seh-bee rings the tram bell, ding-ding, we never go too far,
+[:] Pah-pee-noh yawns a giant yawn: "Just one more level, then bed!"
+[:] The sleepy monsters pop in sparkles, rainbows overhead.
+[[C5]]
+[:] Faster, faster through the neon, hold on tight and don't let go...
+[[D6]]
+[:] Ah-leh, Seh-bee, Pah-pee-noh, on a neon night run!
+[:] Racing through the city lights till the morning sun!
+[:] If the dark gets kind of scary, just look who's by your side:
+[:] Three hearts beating like a drum on the neon ride!
+[[E7]]
+[:] The night is never scary when you're not alone,
+[:] Every little streetlight is leading us back home.
+[[F8]]
+[[D9]]
+[:] Ah-leh, Seh-bee, Pah-pee-noh, on a neon night run!
+[:] Racing through the city lights till the morning sun!
+[:] If the dark gets kind of scary, just look who's by your side:
+[:] Three hearts beating like a drum on the neon ride!
+[[G10]]
+[:] (One more level... then bed.)

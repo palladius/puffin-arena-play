@@ -1,0 +1,13 @@
+Arena Loop 4 (Ska-Punk Brass)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 2) · Genre: Instrumental Ska-Punk · GHI #56
+Seamless loop: beat-aligned 4-bar phrases (scripts/music/loop_seam.py), seam checked by Gemini (no discontinuity heard).
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Instrumental only, NO vocals, no voices, no shouts. A steady, seamless background loop for a family video game: bouncy instrumental ska-punk rock at exactly 170 BPM in 4/4, B-flat major, offbeat distorted guitar skanks, punchy punk drums, a tight horn section (trumpet, trombone, sax) playing a catchy brass riff, driving bass. Playful and cheeky, constant energy from start to end: no intro, no fade-in, no ending, no fade-out, no breakdown; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[[A1]]
+[[A2]]
+[[A3]]

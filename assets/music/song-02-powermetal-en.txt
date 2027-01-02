@@ -1,0 +1,98 @@
+Knights of the Puffin Shield
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 5) · Genre: Power Metal · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py) and an instrument check (distorted guitars + double kick: real power metal).
+
+=== Lyria prompt + lyrics (critic-approved, 9.8/10) ===
+PROMPT (style, goes before lyrics):
+HEAVY METAL. Loud, fast, epic European power metal: wall of heavily distorted electric guitars, galloping palm-muted riffs, machine-gun double-kick drums, shredding twin harmonized lead guitars, thundering bass, big operatic metal choir and timpani, 180 BPM, major key, triumphant and heroic. Powerful high male metal tenor (clean singing, no growls) in English, a big gang choir on the names and the words in parentheses. A blazing dueling twin-guitar solo, final chorus one key up. About 2 minutes 50 seconds. Clean lyrics. The three names are Italian: "Àle" is two syllables AH-leh (stress on AH, never the English word "ale"), "Sèby" is SEH-bee (stress on SEH, two clear syllables), "Papìno" is pah-PEE-noh (stress on PEE); never sing "a-LAY" or "a-LÈ" for Àle.
+
+[Intro - choir and orchestra, then the band crashes in]
+Puffin Arena! (Hey! Hey!)
+
+[Verse 1]
+From the mountains came the thunder, from the lake a mighty roar,
+there's a giant at the gateway, knocking loudly at our door;
+but the couch became a castle and the cushions turned to steel,
+three brave knights are standing ready with a puffin on their shield!
+
+[Pre-Chorus]
+Hold the line (hold the line!), hold my hand (hold my hand!),
+we will never be alone!
+
+[Chorus - gang choir]
+Àle! Sèby! Papìno! Riding on the wings of fire!
+Brave is not the one who's fearless, brave is staying when you're tired!
+Raise the shield and sing together, let the giant hear our call:
+we are three, and three is plenty, three together never fall!
+
+[Verse 2]
+Àle swings the sword of lightning, Sèby rides the iron train,
+Papìno shouts a silly war cry, then he trips, and tries again;
+when the giant's fist comes crashing, we just jump and duck and spin,
+and his armour bursts into confetti, rainbow colours in the wind!
+
+[Pre-Chorus]
+Hold the line (hold the line!), hold my hand (hold my hand!),
+we will never be alone!
+
+[Chorus]
+Àle! Sèby! Papìno! Riding on the wings of fire!
+Brave is not the one who's fearless, brave is staying when you're tired!
+Raise the shield and sing together, let the giant hear our call:
+we are three, and three is plenty, three together never fall!
+
+[Bridge - half-time, soft choir]
+Even heroes sometimes tremble, even knights can feel afraid,
+but a friend who whispers "we can do it" makes the shaking fade.
+
+[Twin Guitar Solo]
+
+[Final Chorus - key change up]
+Àle! Sèby! Papìno! Riding on the wings of fire!
+Brave is not the one who's fearless, brave is staying when you're tired!
+Raise the shield and sing together, let the giant hear our call:
+we are three, and three is plenty, three together never fall!
+
+[Outro - choir]
+Three together... never fall!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Puffin arena! (Hey! Hey!)
+[[B1]]
+[:] From the mountains came the thunder, from the lake a mighty roar,
+[:] There's a giant at the gateway, knocking loudly at our door;
+[:] But the couch became a castle and the cushions turned to steel,
+[:] Three brave knights are standing ready with a puffin on their shield!
+[[C2]]
+[:] Hold the line (hold the line!), hold my hand (hold my hand!),
+[:] We will never be alone!
+[[D3]]
+[:] Àle! Sèby! Papìno! Riding on the wings of fire!
+[:] Brave is not the one who's fearless, brave is staying when you're tired!
+[:] Raise the shield and sing together, let the giant hear our call:
+[:] We are three, and three is plenty, three together never fall!
+[[B4]]
+[:] Àle swings the sword of lightning, Sèby rides the iron train,
+[:] Papìno shouts a silly war cry, then he trips, and tries again;
+[:] When the giant's fist comes crashing, we just jump and duck and spin,
+[:] And his armour bursts into confetti, rainbow colours in the wind!
+[[C5]]
+[:] Hold the line (hold the line!), hold my hand (hold my hand!),
+[:] We will never be alone!
+[[D6]]
+[:] Àle! Sèby! Papìno! Riding on the wings of fire!
+[:] Brave is not the one who's fearless, brave is staying when you're tired!
+[:] Raise the shield and sing together, let the giant hear our call:
+[:] We are three, and three is plenty, three together never fall!
+[[E7]]
+[:] (Even heroes sometimes tremble, even knights can feel afraid,)
+[:] (But a friend who whispers "we can do it" makes the shaking fade.)
+[[F8]]
+[[D9]]
+[:] Àle! Sèby! Papìno! Riding on the wings of fire!
+[:] Brave is not the one who's fearless, brave is staying when you're tired!
+[:] Raise the shield and sing together, let the giant hear our call:
+[:] We are three, and three is plenty, three together never fall!
+[[G10]]
+[:] (Three together... never fall!)

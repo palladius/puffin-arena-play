@@ -1,0 +1,102 @@
+Tre Cuori, Un Divano
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 5) · Genre: Anime Opening · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 8.9/10) ===
+PROMPT (style, goes before lyrics):
+Japanese anime opening theme (J-rock anisong, like a 90s shōnen TV opening) sung in Italian: explosive intro with a shouted call, soaring string section, bright brass stabs, fast distorted J-rock guitars, melodic bass runs, energetic drums, 168 BPM, major key with an emotional minor-key pre-chorus that lifts into a huge, triumphant chorus. Passionate, clear Italian male lead vocal (heroic anime singer), a children's choir shouting the words in parentheses. Short shredding guitar solo, final chorus one key up. About 2 minutes 40 seconds. Family-friendly. Sung entirely in Italian with Italian pronunciation: Àle is two syllables "A-le" with the stress on the first A (NOT the English word "ale", and never "a-LÈ" like a football chant "alé!"), "Sèby" is "SÈ-bi" (stress on the first syllable, two clear syllables), "Papìno" is "pa-PÌ-no" (stress on PÌ).
+
+[Intro - shouted, big drum fill]
+Àle! Sèby! Papìno!
+Trasformazione... VIA!
+
+[Verse 1]
+Quando il sole scende giù e la scuola è finita,
+sul divano si accende la più grande partita;
+tre joystick tra le mani, tre cuori a mille all'ora,
+il mondo ha bisogno di noi: si parte ancora!
+
+[Pre-Chorus - minor key, building]
+Non serve essere giganti (giganti!), basta essere in tre,
+se uno cade gli altri due gli danno la mano: ehi!
+
+[Chorus - huge, children's choir]
+Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+Tre eroi su un divano, più forti di mille mostri!
+Se la strada si fa dura, non ci fermeremo mai:
+insieme, insieme, insieme... vedrai!
+
+[Verse 2]
+Àle, fulmine coraggioso, spada d'arcobaleno,
+Sèby guida il tram volante: dlin dlin, sempre pieno!
+Papìno inciampa buffo, poi si rialza in un momento,
+i mostri scoppiano in coriàndoli che volano nel vento!
+
+[Pre-Chorus]
+Non serve essere giganti (giganti!), basta essere in tre,
+se uno cade gli altri due gli danno la mano: ehi!
+
+[Chorus]
+Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+Tre eroi su un divano, più forti di mille mostri!
+Se la strada si fa dura, non ci fermeremo mai:
+insieme, insieme, insieme... vedrai!
+
+[Bridge - strings only, soft, then building]
+E se un giorno perderemo, ci faremo una risata:
+c'è sempre un'altra vita per la prossima giocata!
+
+[Guitar Solo - fast, melodic]
+
+[Final Chorus - key change up]
+Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+Tre eroi su un divano, più forti di mille mostri!
+Se la strada si fa dura, non ci fermeremo mai:
+insieme, insieme, insieme... vedrai!
+
+[Outro - choir shouting]
+Tre cuori! Un divano!
+Puffin Arena!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Àle! Sèby! Papìno!
+[:] Trasformazione... VIA!
+[[B1]]
+[:] Quando il sole scende giù e la scuola è finita,
+[:] Sul divano si accende la più grande partita;
+[:] Tre joystick tra le mani, tre cuori a mille all'ora,
+[:] Il mondo ha bisogno di noi: si parte ancora!
+[[C2]]
+[:] Non serve essere giganti (giganti!), basta essere in tre,
+[:] Se uno cade gli altri due gli danno la mano: ehi!
+[[D3]]
+[:] Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+[:] Tre eroi su un divano, più forti di mille mostri!
+[:] Se la strada si fa dura, non ci fermeremo mai:
+[:] Insieme, insieme, insieme... vedrai!
+[[B4]]
+[:] Àle, fulmine coraggioso, spada d'arcobaleno,
+[:] Sèby guida il tram volante: dlin dlin, sempre pieno!
+[:] Papìno inciampa buffo, poi si rialza in un momento,
+[:] I mostri scoppiano in coriàndoli che volano nel vento!
+[[C5]]
+[:] Non serve essere giganti (giganti!), basta essere in tre,
+[:] Se uno cade gli altri due gli danno la mano: ehi!
+[[D6]]
+[:] Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+[:] Tre eroi su un divano, più forti di mille mostri!
+[:] Se la strada si fa dura, non ci fermeremo mai:
+[:] Insieme, insieme, insieme... vedrai!
+[[E7]]
+[:] E se un giorno perderemo, ci faremo una risata:
+[:] C'è sempre un'altra vita per la prossima giocata!
+[[F8]]
+[[D9]]
+[:] Àle, Sèby e Papìno, siamo noi, siamo i più tosti!
+[:] Tre eroi su un divano, più forti di mille mostri!
+[:] Se la strada si fa dura, non ci fermeremo mai:
+[:] Insieme, insieme, insieme... vedrai!
+[[G10]]
+[:] Tre cuori! Un divano!
+[:] Puffin Arena!

@@ -1,0 +1,94 @@
+Il Böögg sulla Montagna
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 10) · Genre: Swiss Folk Metal · GHI #56
+Take chosen for real folk-METAL instrumentation (instrument check: prominent distorted guitars + double kick) and neutral name checks (Papìno 6/6). coriàndoli stress not confirmed by the neutral check (locator unreliable): listen to the bridge.
+
+=== Lyria prompt + lyrics (critic-approved, 9.4/10) ===
+PROMPT (style, goes before lyrics):
+HEAVY FOLK METAL sung in Italian, performed by a heavy metal band (think a loud metal band covering an alpine song). Loud distorted electric guitars and heavy chugging metal riffs, pounding double-kick drums and a driving metal bass are the foundation; on top, Swiss alpine folk colours: an alphorn intro, cowbells, accordion and hurdy-gurdy melodies doubling the guitar riffs, tin whistle, 160 BPM, major key, triumphant and joyful but definitely metal (not polka, not schlager). Strong Italian male metal lead vocal (clean, no growls), a big folk-metal choir, and real alpine YODELING on the "Jo-la-di-ri-hu" lines. Accordion and shredding guitar solo. About 2 minutes 40 seconds. Clean lyrics. Sung in Italian with Italian pronunciation: Àle is two syllables "A-le" with the stress on the first A (NOT the English word "ale", and never "a-LÈ" like a football chant "alé!"), "Sèby" is "SÈ-bi" (stress on the first syllable, two clear syllables), "Papìno" is "pa-PÌ-no" (stress on PÌ). "Böögg" is the Swiss German snowman name, one syllable, pronounced like "bœk".
+
+[Intro - alphorn call, then crushing distorted metal guitars and double-kick drums crash in, yodel over the riff]
+Jo-la-di-ri-hu! Jo-la-di-ri-hu!
+
+[Verse 1]
+Su in alto tra le Alpi, dove fischia la marmotta,
+c'è un pupazzo grande e bianco che ci sfida alla lotta:
+è il Böögg dell'inverno, col cappello e il nasone,
+vuole il freddo per sempre, ma noi abbiamo una canzone!
+
+[Pre-Chorus]
+Tre voci per la valle (eh-oh!), più forti della bufera!
+
+[Chorus - full heavy metal band, folk-metal choir]
+Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+Quando il Böögg si scioglie, arriva la primavera:
+jodel, jodel, tutti insieme, fino a sera!
+
+[Verse 2]
+Àle sale sulla cima, lancia palle di neve d'oro,
+Sèby arriva in cremagliera: ciuf ciuf, che tesoro!
+E Papìno prova lo jodel, ma gli esce un raglione:
+ridono perfino le mucche con il loro campanone!
+
+[Pre-Chorus]
+Tre voci per la valle (eh-oh!), più forti della bufera!
+
+[Chorus]
+Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+Quando il Böögg si scioglie, arriva la primavera:
+jodel, jodel, tutti insieme, fino a sera!
+
+[Bridge - accordion over a heavy half-time metal riff]
+Ciao ciao, Böögg, ti sciogli in coriàndoli e neve,
+anche il lungo inverno finisce, la primavera arriva lieve! (eh-oh!)
+
+[Shredding Metal Guitar Solo, then accordion, yodel]
+
+[Final Chorus - heaviest, double-kick drums, everybody]
+Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+Quando il Böögg si scioglie, arriva la primavera:
+jodel, jodel, tutti insieme, fino a sera!
+
+[Outro - final heavy metal power chords, yodel, cowbells]
+Jo-la-di-ri-hu! Ciao, Böögg!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Jo-la-di-ri-hu! Jo-la-di-ri-hu!
+[[B1]]
+[:] Su in alto tra le Alpi, dove fischia la marmotta,
+[:] C'è un pupazzo grande e bianco che ci sfida alla lotta:
+[:] È il Böögg dell'inverno, col cappello e il nasone,
+[:] Vuole il freddo per sempre, ma noi abbiamo una canzone!
+[[C2]]
+[:] Tre voci per la valle (eh-oh!), più forti della bufera!
+[[D3]]
+[:] Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+[:] Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+[:] Quando il Böögg si scioglie, arriva la primavera:
+[:] Jodel, jodel, tutti insieme, fino a sera!
+[[B4]]
+[:] Àle sale sulla cima, lancia palle di neve d'oro,
+[:] Sèby arriva in cremagliera: ciuf ciuf, che tesoro!
+[:] E Papìno prova lo jodel, ma gli esce un raglione:
+[:] Ridono perfino le mucche con il loro campanone!
+[[C5]]
+[:] Tre voci per la valle (eh-oh!), più forti della bufera!
+[[D6]]
+[:] Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+[:] Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+[:] Quando il Böögg si scioglie, arriva la primavera:
+[:] Jodel, jodel, tutti insieme, fino a sera!
+[[E7]]
+[:] Ciao ciao, Böögg, ti sciogli in coriàndoli e neve,
+[:] Anche il lungo inverno finisce, la primavera arriva lieve! (eh-oh!)
+[[F8]]
+[[D9]]
+[:] Àle, Sèby e Papìno, jodel sulla montagna! (Jo-la-di-ri-hu!)
+[:] Batti i piedi, suona il corno, splende il sole in campagna! (Jo-la-di-ri-hu!)
+[:] Quando il Böögg si scioglie, arriva la primavera:
+[:] Jodel, jodel, tutti insieme, fino a sera!
+[[G10]]
+[:] Jo-la-di-ri-hu! Ciao, Böögg!

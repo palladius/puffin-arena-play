@@ -1,0 +1,13 @@
+Arena Loop 1 (Hard Rock)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Instrumental Hard Rock · GHI #56
+Seamless loop: beat-aligned 4-bar phrases (scripts/music/loop_seam.py), seam checked by Gemini (no discontinuity heard).
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Instrumental only, NO vocals, no voices, no choir. A steady, seamless background loop for a family video game: driving mid-tempo hard rock at exactly 132 BPM in 4/4, E major, a palm-muted chugging rhythm guitar riff, a catchy but simple lead guitar motif, solid rock drums, bass locked to the kick. Constant energy from start to end: no intro, no fade-in, no ending, no fade-out, no breakdown, no big solo; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[[A1]]
+[[A2]]
+[[A3]]

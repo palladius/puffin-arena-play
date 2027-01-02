@@ -1,0 +1,98 @@
+Il Trenino di Sèby
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Kids Rock and Roll · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 8.9/10) ===
+PROMPT (style, goes before lyrics):
+Happy kids' rock-and-roll train song sung in Italian (rockabilly / skiffle shuffle that sounds like a steam train, Johnny Cash "freight train" boom-chicka rhythm): train-whistle intro, chugging snare brushes, slap bass, twangy guitar, harmonica, a tram bell "dlin dlin", hand claps, 140 BPM, major key, sing-along. Friendly, smiling Italian male lead vocal and a joyful children's choir on the chorus and the words in parentheses. A harmonica solo. About 2 minutes 30 seconds. Family-friendly. Sung entirely in Italian with Italian pronunciation: Àle is two syllables "A-le" with the stress on the first A (NOT the English word "ale"), "Sèby" is "SÈ-bi" (stress on the first syllable), "Papìno" is "pa-PÌ-no" (stress on PÌ). "S-Bahn" is said "Ès-Bahn".
+
+[Intro - train whistle, bell, spoken]
+Tuu-tuu! Dlin dlin! Tutti in carrozza!
+
+[Verse 1]
+Sèby è il macchinista col berretto tutto blu,
+fischia forte il suo trenino: tuu-tuu, tuu-tuu!
+Passa il tram numero undici, passa la S-Bahn,
+ferma a tutte le stazioni: din-don, eccola là!
+
+[Pre-Chorus - call and response]
+Biglietto? (Biglietto!) Timbrato? (Timbrato!)
+Si parte, tutti a bordo, chi c'è c'è!
+
+[Chorus - children's choir]
+Ciuf ciuf, il trenino di Sèby attraversa la città!
+Àle fa il capotreno, Papìno in fondo sta!
+Nessuno resta a piedi, c'è un posto anche per te:
+ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+
+[Verse 2]
+C'è un mostro sui binari, ha il nasone tutto blu,
+Sèby non gli fa la guerra, dice: "Dai, sali anche tu!"
+Il mostro fa un sorriso, timbra il suo biglietto e via:
+adesso siamo in quattro, che bella compagnìa!
+
+[Pre-Chorus]
+Biglietto? (Biglietto!) Timbrato? (Timbrato!)
+Si parte, tutti a bordo, chi c'è c'è!
+
+[Chorus]
+Ciuf ciuf, il trenino di Sèby attraversa la città!
+Àle fa il capotreno, Papìno in fondo sta!
+Nessuno resta a piedi, c'è un posto anche per te:
+ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+
+[Bridge - softer, a tunnel]
+Galleria! (Che buio!) Chi ha paura? (Nessuno!)
+Ci teniamo per la mano... ed ecco il lago, che splendore!
+
+[Harmonica Solo]
+
+[Final Chorus - everybody, faster]
+Ciuf ciuf, il trenino di Sèby attraversa la città!
+Àle fa il capotreno, Papìno in fondo sta!
+Nessuno resta a piedi, c'è un posto anche per te:
+ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+
+[Outro - spoken, train slowing down]
+Capolìnea! Tutti giù... domani si riparte! Tuu-tuu!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Tuu-tuu! Dlin dlin! Tutti in carrozza!
+[[B1]]
+[:] Sèby è il macchinista col berretto tutto blu,
+[:] Fischia forte il suo trenino: tuu-tuu, tuu-tuu!
+[:] Passa il tram numero undici, passa la S-Bahn,
+[:] Ferma a tutte le stazioni: din-don, eccola là!
+[[C2]]
+[:] Biglietto? (Biglietto!) Timbrato? (Timbrato!)
+[:] Si parte, tutti a bordo, chi c'è c'è!
+[[D3]]
+[:] Ciuf ciuf, il trenino di Sèby attraversa la città!
+[:] Àle fa il capotreno, Papìno in fondo sta!
+[:] Nessuno resta a piedi, c'è un posto anche per te:
+[:] Ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+[[B4]]
+[:] C'è un mostro sui binari, ha il nasone tutto blu,
+[:] Sèby non gli fa la guerra, dice: 'Dai, sali anche tu!'
+[:] Il mostro fa un sorriso, timbra il suo biglietto e via:
+[:] Adesso siamo in quattro, che bella compagnìa!
+[[C5]]
+[:] Biglietto? (Biglietto!) Timbrato? (Timbrato!)
+[:] Si parte, tutti a bordo, chi c'è c'è!
+[[D6]]
+[:] Ciuf ciuf, il trenino di Sèby attraversa la città!
+[:] Àle fa il capotreno, Papìno in fondo sta!
+[:] Nessuno resta a piedi, c'è un posto anche per te:
+[:] Ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+[[E7]]
+[:] Galleria! (Che buio!) Chi ha paura? (Nessuno!)
+[:] Ci teniamo per la mano... ed ecco il lago, che splendore!
+[[F8]]
+[[D9]]
+[:] Ciuf ciuf, il trenino di Sèby attraversa la città!
+[:] Àle fa il capotreno, Papìno in fondo sta!
+[:] Nessuno resta a piedi, c'è un posto anche per te:
+[:] Ciuf ciuf, il trenino di Sèby, tutti insieme, uno, due, tre!
+[[G10]]
+[:] Capolìnea! Tutti giù... domani si riparte! Tuu-tuu!

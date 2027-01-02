@@ -1,0 +1,98 @@
+Non Si Molla Mai
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 3) · Genre: Punk-Pop · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 9.7/10) ===
+PROMPT (style, goes before lyrics):
+Fast, happy 2000s pop-punk (Green Day / Blink-182 / Sum 41 energy) sung in Italian: buzzsaw power chords, punchy palm-muted verses, fast snare-driven drums, 190 BPM, major key, shout-along gang vocals in the chorus and on the words in parentheses. Energetic, slightly cheeky Italian male lead vocal. Short punk guitar solo, a half-time breakdown bridge, then a last explosive chorus. About 2 minutes 20 seconds. Family-friendly. Sung entirely in Italian with Italian pronunciation: Àle is two syllables "A-le" with the stress on the first A (NOT the English word "ale"), "Sèby" is "SÈ-bi" (stress on the first syllable), "Papìno" is "pa-PÌ-no" (stress on PÌ).
+
+[Intro - count-in shouted]
+Uno, due, tre, quattro!
+
+[Verse 1]
+Suona la sveglia, c'è un'ondata in arrivo,
+mostri a cavallo, mostri col naso cattivo,
+io scivolo, cado, mi sbuccio il ginocchio,
+ma mi rialzo più forte, con la grinta nell'occhio!
+
+[Pre-Chorus]
+E se va male? (E allora?)
+Si ricomincia da capo! (Da capo!)
+
+[Chorus - gang vocals]
+Non si molla mai! (Mai, mai!) Àle grida: "Ancora!"
+Non si molla mai! (Mai, mai!) Sèby: "Tocca a me, ora!"
+E Papìno inciampa nel filo e fa una capriola:
+non si molla mai, la nostra squadra vola!
+
+[Verse 2]
+Perdere fa arrabbiare, lo so, ci sta, è normale,
+fai tre bei respiri e la rabbia scende le scale;
+chi ha vinto ti dà il cinque, chi ha perso ride uguale,
+è soltanto un gioco, l'amicizia è quel che vale!
+
+[Pre-Chorus]
+E se va male? (E allora?)
+Si ricomincia da capo! (Da capo!)
+
+[Chorus]
+Non si molla mai! (Mai, mai!) Àle grida: "Ancora!"
+Non si molla mai! (Mai, mai!) Sèby: "Tocca a me, ora!"
+E Papìno inciampa nel filo e fa una capriola:
+non si molla mai, la nostra squadra vola!
+
+[Bridge - half-time breakdown]
+Cadere non è perdere, perdere è non provarci,
+e noi ci proviamo sempre: nessuno può fermarci!
+
+[Guitar Solo - short punk]
+
+[Final Chorus - everybody]
+Non si molla mai! (Mai, mai!) Àle grida: "Ancora!"
+Non si molla mai! (Mai, mai!) Sèby: "Tocca a me, ora!"
+E Papìno inciampa nel filo e fa una capriola:
+non si molla mai, la nostra squadra vola!
+
+[Outro - shouted]
+Non si molla... MAI!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Uno, due, tre, quattro!
+[[B1]]
+[:] Suona la sveglia, c'è un'ondata in arrivo,
+[:] Mostri a cavallo, mostri col naso cattivo,
+[:] Io scivolo, cado, mi sbuccio il ginocchio,
+[:] Ma mi rialzo più forte, con la grinta nell'occhio!
+[[C2]]
+[:] E se va male? (E allora?)
+[:] Si ricomincia da capo! (Da capo!)
+[[D3]]
+[:] Non si molla mai! (Mai, mai!) Àle grida: 'Ancora!'
+[:] Non si molla mai! (Mai, mai!) Sèby: 'Tocca a me, ora!'
+[:] E Papìno inciampa nel filo e fa una capriola:
+[:] Non si molla mai, la nostra squadra vola!
+[[B4]]
+[:] Perdere fa arrabbiare, lo so, ci sta, è normale,
+[:] Fai tre bei respiri e la rabbia scende le scale;
+[:] Chi ha vinto ti dà il cinque, chi ha perso ride uguale,
+[:] È soltanto un gioco, l'amicizia è quel che vale!
+[[C5]]
+[:] E se va male? (E allora?)
+[:] Si ricomincia da capo! (Da capo!)
+[[D6]]
+[:] Non si molla mai! (Mai, mai!) Àle grida: 'Ancora!'
+[:] Non si molla mai! (Mai, mai!) Sèby: 'Tocca a me, ora!'
+[:] E Papìno inciampa nel filo e fa una capriola:
+[:] Non si molla mai, la nostra squadra vola!
+[[E7]]
+[:] Cadere non è perdere, perdere è non provarci,
+[:] E noi ci proviamo sempre: nessuno può fermarci!
+[[F8]]
+[[D9]]
+[:] Non si molla mai! (Mai, mai!) Àle grida: 'Ancora!'
+[:] Non si molla mai! (Mai, mai!) Sèby: 'Tocca a me, ora!'
+[:] E Papìno inciampa nel filo e fa una capriola:
+[:] Non si molla mai, la nostra squadra vola!
+[[G10]]
+[:] Non si molla... MAI!

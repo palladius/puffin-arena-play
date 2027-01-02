@@ -1,0 +1,84 @@
+Confetti Skank
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 6) · Genre: Ska · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 9.5/10) ===
+PROMPT (style, goes before lyrics):
+Upbeat third-wave ska in the classic 2-tone and 90s ska-punk style: offbeat skank guitar chops, bouncy walking bass, a punchy horn section (trumpet, trombone, saxophone) with big brass riffs and stabs, hi-hat driven drums, organ bubble, 165 BPM, major key, party feel. Cheerful, cheeky male lead vocal in English, gang vocals on the words in parentheses. A trumpet solo. About 2 minutes 30 seconds. Family-friendly. The three names are Italian: "Àle" is two syllables AH-leh (stress on AH, never the English word "ale"), "Sèby" is SEH-bee (stress on SEH, two clear syllables), "Papìno" is pah-PEE-noh (stress on PEE); never sing "a-LAY" or "a-LÈ" for Àle.
+
+[Intro - horn fanfare]
+Pick it up! Pick it up! Pick it up!
+
+[Verse 1]
+Monsters marching down the street with a stompy, stompy beat,
+but we've got a secret weapon: dancing on our happy feet!
+Every time a monster's beaten, POP! a rain of colour comes,
+confetti flying everywhere to the trumpets and the drums!
+
+[Chorus - gang vocals]
+Do the Confetti Skank! (Skank!) Àle, Sèby, Papìno!
+Knees up, elbows out, everybody, here we go!
+Shiny coins are falling down, share them with your crew:
+one for me and one for you, look what we can do!
+
+[Verse 2]
+Àle is the Coin King with a hundred and three,
+the shiniest pile in the arena, come and see!
+Sèby rings the tram bell, ding-ding, right on the beat,
+Papìno's dancing like a chicken with his two left feet!
+
+[Chorus]
+Do the Confetti Skank! (Skank!) Àle, Sèby, Papìno!
+Knees up, elbows out, everybody, here we go!
+Shiny coins are falling down, share them with your crew:
+one for me and one for you, look what we can do!
+
+[Bridge - horns drop out, just bass and skank guitar]
+The Coin King throws a handful high into the golden glow:
+a king who shares his treasure is the coolest king to know!
+
+[Trumpet Solo]
+
+[Final Chorus]
+Do the Confetti Skank! (Skank!) Àle, Sèby, Papìno!
+Knees up, elbows out, everybody, here we go!
+Shiny coins are falling down, share them with your crew:
+one for me and one for you, look what we can do!
+
+[Outro - horns]
+Skank! Skank! Confetti!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Pick it up! Pick it up! Pick it up!
+[[B1]]
+[:] Monsters marching down the street with a stompy, stompy beat,
+[:] But we've got a secret weapon: dancing on our happy feet!
+[:] Every time a monster's beaten, pop! a rain of colour comes,
+[:] Confetti flying everywhere to the trumpets and the drums!
+[[C2]]
+[:] Do the Confetti Skank! (Skank!) Ah-leh, Seh-bee, Pah-pee-noh!
+[:] Knees up, elbows out, everybody, here we go!
+[:] Shiny coins are falling down, share them with your crew:
+[:] One for me and one for you, look what we can do!
+[[B3]]
+[:] Ah-leh is the coin king with a hundred and three,
+[:] The shiniest pile in the arena, come and see!
+[:] Seh-bee rings the tram bell, ding-ding, right on the beat,
+[:] Pah-pee-noh's dancing like a chicken with his two left feet!
+[[C4]]
+[:] Do the Confetti Skank! (Skank!) Ah-leh, Seh-bee, Pah-pee-noh!
+[:] Knees up, elbows out, everybody, here we go!
+[:] Shiny coins are falling down, share them with your crew:
+[:] One for me and one for you, look what we can do!
+[[D5]]
+[:] The coin king throws a handful high into the golden glow:
+[:] A king who shares his treasure is the coolest king to know!
+[[E6]]
+[[C7]]
+[:] Do the Confetti Skank! (Skank!) Ah-leh, Seh-bee, Pah-pee-noh!
+[:] Knees up, elbows out, everybody, here we go!
+[:] Shiny coins are falling down, share them with your crew:
+[:] One for me and one for you, look what we can do!
+[[F8]]
+[:] Skank! Skank! Confetti!

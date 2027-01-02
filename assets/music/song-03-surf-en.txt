@@ -1,0 +1,84 @@
+Badi Surf Patrol
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Surf Rock · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 9.1/10) ===
+PROMPT (style, goes before lyrics):
+Classic 1960s surf rock (Dick Dale, The Ventures, Beach Boys harmonies): drenched-in-reverb tremolo-picked Fender guitar, twangy lead, driving floor-tom drums, upright-feeling bass, organ, hand claps, 160 BPM, sunny major key. Cheerful male lead vocal in English with bright Beach Boys style backing harmonies ("ooh-wee-ooh") and kids shouting the words in parentheses. A fast reverb surf guitar solo. About 2 minutes 30 seconds. Family-friendly. The three names are Italian: "Àle" is two syllables AH-leh (stress on AH, never the English word "ale"), "Sèby" is SEH-bee (stress on SEH), "Papìno" is pah-PEE-noh (stress on PEE).
+
+[Intro - surf guitar riff]
+Badi Surf Patrol! (Woo!)
+
+[Verse 1]
+The sun is shining on the lake, the water's cold and blue,
+it's summer time in Zürich town, the ice cream's dripping too;
+then a monster does a belly flop right in the swimming pool:
+splash! The Badi Surf Patrol is here, and keeping cool!
+
+[Chorus - harmonies]
+Àle, Sèby, Papìno, ride the wave (ride the wave!),
+confetti water balloons, that's how we save the day!
+Nobody's left on the beach, everybody comes along,
+Badi Surf Patrol, singing our summer song!
+
+[Verse 2]
+Àle surfs the biggest wave and shows off every trick,
+Sèby steers the ferry boat, toot-toot, come on, quick-quick!
+Papìno does a cannonball, the splash goes to the sky,
+the monsters burst in sparkly foam and wave us all goodbye!
+
+[Chorus]
+Àle, Sèby, Papìno, ride the wave (ride the wave!),
+confetti water balloons, that's how we save the day!
+Nobody's left on the beach, everybody comes along,
+Badi Surf Patrol, singing our summer song!
+
+[Bridge - softer, ooh-wee-ooh harmonies]
+When the sun goes down on the Badi and the lake turns gold,
+we share one last ice cream: three spoons, and stories to be told.
+
+[Surf Guitar Solo]
+
+[Final Chorus]
+Àle, Sèby, Papìno, ride the wave (ride the wave!),
+confetti water balloons, that's how we save the day!
+Nobody's left on the beach, everybody comes along,
+Badi Surf Patrol, singing our summer song!
+
+[Outro]
+Surf's up! (Woo!)
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Badi Surf Patrol! (Woo!)
+[[B1]]
+[:] The sun is shining on the lake, the water's cold and blue,
+[:] It's summer time in Zürich town, the ice cream's dripping too;
+[:] Then a monster does a belly flop right in the swimming pool:
+[:] Splash! The Badi Surf Patrol is here, and keeping cool!
+[[C2]]
+[:] Àle, Sèby, Papìno, ride the wave (ride the wave!),
+[:] Confetti water balloons, that's how we save the day!
+[:] Nobody's left on the beach, everybody comes along,
+[:] Badi Surf Patrol, singing our summer song!
+[[B3]]
+[:] Àle surfs the biggest wave and shows off every trick,
+[:] Sèby steers the ferry boat, toot-toot, come on, quick-quick!
+[:] Papìno does a cannonball, the splash goes to the sky,
+[:] The monsters burst in sparkly foam and wave us all goodbye!
+[[C4]]
+[:] Àle, Sèby, Papìno, ride the wave (ride the wave!),
+[:] Confetti water balloons, that's how we save the day!
+[:] Nobody's left on the beach, everybody comes along,
+[:] Badi Surf Patrol, singing our summer song!
+[[D5]]
+[:] When the sun goes down on the Badi and the lake turns gold,
+[:] We share one last ice cream: three spoons, and stories to be told.
+[[E6]]
+[[C7]]
+[:] Àle, Sèby, Papìno, ride the wave (ride the wave!),
+[:] Confetti water balloons, that's how we save the day!
+[:] Nobody's left on the beach, everybody comes along,
+[:] Badi Surf Patrol, singing our summer song!
+[[F8]]
+[:] Surf's up! (Woo!)

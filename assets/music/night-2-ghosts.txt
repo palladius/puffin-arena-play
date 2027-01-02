@@ -1,0 +1,36 @@
+Notte: Fantasmini nel Bosco
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-4 (take 2) · Genre: Dark Ambient (kids) · GHI #56
+🌙 Night bed (Giorno/Notte): prompt passed the kids-game-designer + Sèby-6 critic (not too scary); Gemini listen: no vocals, no words, no screams; seam: no discontinuity heard.
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Spooky night forest bed at 72 BPM in 4/4, E minor: soft plucked pizzicato strings tiptoeing in a sneaky cartoon pattern, a wobbly theremin-like ghost melody, a celesta answering it slightly out of tune, low cello drone, an owl hooting far away now and then, distant rattling chains, a slow heartbeat-like kick on beats 1 and 3, cold airy "oooh" wind pads (no words). Instrumental only: NO singing, NO lyrics, NO intelligible words, NO screams, NO shrieks, no jump-scare hits. Spooky-fun Halloween night music for a family video game for kids aged 6 to 8, like a cartoon haunted-mansion level (Scooby-Doo, Luigi's Mansion), mysterious and a little bit scary but playful, never real horror. Steady and seamless from start to end: no intro, no fade-in, no ending, no fade-out, no big build-up; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+# Spooky Forest Bed
+> This is a whimsical and mysterious instrumental cartoon Halloween soundtrack piece composed in E minor at 72 BPM with a clean, polished studio production, containing no intelligible vocals. The track is purely instrumental and sets a fun, playful spooky mood designed for a children's haunted mansion video game level. The arrangement is built around soft plucked pizzicato strings playing sneaky tiptoeing patterns, a low cello drone, and a slow, muted heartbeat-like kick on beats 1 and 3. Playful melodic counterpoint is provided by a wobbly theremin lead answered by a quirky, detuned celesta, accented by distant rattling chains, occasional far-off owl hoots, and cold, airy synth wind textures. The track maintains a steady, seamless dynamic groove throughout, structured as a continuous loop without dramatic builds or dropouts. The production is clean, crisp, and high-fidelity, featuring a focused, centered mix with subtle stereo placement for atmospheric sound effects.
+> is_full_song: true
+> is_instrumental: true
+> mosic: 4.5
+> duration_secs: 90
+> bpm: 72
+
+## A
+
+> Sneaky pizzicato strings tiptoe in a steady cartoon groove over a low cello drone, a gentle heartbeat kick on beats 1 and 3, and cold airy wind textures.
+
+## B
+
+> A wobbly theremin-like melody floats above the pizzicato groove, answered by a quirky, detuned celesta motif with distant rattling chain accents.
+
+## A
+
+> The tiptoeing pizzicato strings and heartbeat kick rhythm continue steadily, accompanied by low cello resonance, airy pads, and a subtle owl hoot in the distance.
+
+## B
+
+> The wobbly theremin and celesta trade playful phrases once more over the persistent plucked strings, low drone, and soft chain rattles.
+
+## A
+
+> Plucked pizzicato strings, low cello drone, and steady heartbeat kick keep the hypnotic groove seamlessly moving, designed to loop cleanly back into the opening.

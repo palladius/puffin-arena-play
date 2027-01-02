@@ -1,0 +1,84 @@
+Lo Swing di Papìno
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Swing Rock · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 8.7/10) ===
+PROMPT (style, goes before lyrics):
+Swing-rock / electro-swing big band sung in Italian (Renato Carosone meets Brian Setzer Orchestra): shuffling swing drums with brushes and kick, walking upright bass, a hot brass section (trumpets, trombones, saxes), rockabilly electric guitar, boogie-woogie piano, finger snaps, 150 BPM swing, major key, joyful and funny. Charismatic Italian male crooner lead vocal with a playful grin, a children's choir on the words in parentheses. Saxophone and guitar solo trade. About 2 minutes 30 seconds. Family-friendly. Sung entirely in Italian with Italian pronunciation: Àle is two syllables "A-le" with the stress on the first A (NOT the English word "ale"), "Sèby" is "SÈ-bi" (stress on the first syllable), "Papìno" is "pa-PÌ-no" (stress on PÌ).
+
+[Intro - big band hit, crooner announcing]
+Signore e signori... Papìno!
+
+[Verse 1]
+È finita la partita, si è spento tutto un po',
+Il divano fa il muso lungo, Àle sbuffa: "Oh, no, no, no!"
+Ma Papìno si alza in piedi, si sistema il cappellino
+e si scatena nello swing del papà più birichino!
+
+[Chorus - children's choir joins]
+Swing, swing, swing, lo swing di Papìno!
+Game Over? Che importa, facciamo un inchino!
+Abbraccio a tre, la musica non si ferma più:
+swing, swing, swing... e rigiochi anche tu!
+
+[Verse 2]
+Gira a destra, gira a sinistra, scivola sul pavimento,
+Àle ride a crepapelle, Sèby salta tutto contento,
+il broncio se n'è andato, è volato via dal camino:
+non si vince sempre, ma si balla sempre con Papìno!
+
+[Chorus]
+Swing, swing, swing, lo swing di Papìno!
+Game Over? Che importa, facciamo un inchino!
+Abbraccio a tre, la musica non si ferma più:
+swing, swing, swing... e rigiochi anche tu!
+
+[Bridge - soft crooner, just piano and brushes]
+Lo sai qual è il segreto, piccolo campione?
+Non è vincere ogni volta: è giocare con passione.
+
+[Sax and Guitar Solo]
+
+[Final Chorus - full band]
+Swing, swing, swing, lo swing di Papìno!
+Game Over? Che importa, facciamo un inchino!
+Abbraccio a tre, la musica non si ferma più:
+swing, swing, swing... e rigiochi anche tu!
+
+[Outro - choir]
+Rifacciamo? (Sì!) Rifacciamo!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] Signore e signori... Papìno!
+[[B1]]
+[:] È finita la partita, si è spento tutto un po',
+[:] Il divano fa il muso lungo, Àle sbuffa: "Oh, no, no, no!"
+[:] Ma Papìno si alza in piedi, si sistema il cappellino
+[:] e si scatena nello swing del papà più birichino!
+[[C2]]
+[:] Swing, swing, swing, lo swing di Papìno!
+[:] Game Over? Che importa, facciamo un inchino!
+[:] Abbraccio a tre, la musica non si ferma più:
+[:] swing, swing, swing... e rigiochi anche tu!
+[[B3]]
+[:] Gira a destra, gira a sinistra, scivola sul pavimento,
+[:] Àle ride a crepapelle, Sèby salta tutto contento,
+[:] il broncio se n'è andato, è volato via dal camino:
+[:] non si vince sempre, ma si balla sempre con Papìno!
+[[C4]]
+[:] Swing, swing, swing, lo swing di Papìno!
+[:] Game Over? Che importa, facciamo un inchino!
+[:] Abbraccio a tre, la musica non si ferma più:
+[:] swing, swing, swing... e rigiochi anche tu!
+[[D5]]
+[:] Lo sai qual è il segreto, piccolo campione?
+[:] Non è vincere ogni volta: è giocare con passione.
+[[E6]]
+[[C7]]
+[:] Swing, swing, swing, lo swing di Papìno!
+[:] Game Over? Che importa, facciamo un inchino!
+[:] Abbraccio a tre, la musica non si ferma più:
+[:] swing, swing, swing... e rigiochi anche tu!
+[[F8]]
+[:] Rifacciamo? (Sì!) Rifacciamo!

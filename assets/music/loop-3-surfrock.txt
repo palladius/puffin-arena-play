@@ -1,0 +1,13 @@
+Arena Loop 3 (Surf Rock)
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 1) · Genre: Instrumental Surf Rock · GHI #56
+Seamless loop: beat-aligned 4-bar phrases (scripts/music/loop_seam.py), seam checked by Gemini (no discontinuity heard).
+
+=== Lyria prompt (instrumental loop, no vocals) ===
+PROMPT:
+Instrumental only, NO vocals, no voices, no shouts. A steady, seamless background loop for a family video game: fast instrumental surf rock at exactly 160 BPM in 4/4, A minor-to-major sunny feel, reverb-drenched tremolo-picked lead guitar, rhythm guitar, driving floor-tom drums, bass, a little organ. Constant energy from start to end: no intro, no fade-in, no ending, no fade-out; the last bar must lead straight back into the first so it can repeat forever. About 1 minute 30 seconds.
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[[B1]]
+[[A2]]
+[[B3]]

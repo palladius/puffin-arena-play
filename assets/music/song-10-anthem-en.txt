@@ -1,0 +1,98 @@
+One More Game!
+Album: Puffin Arena · Artist: Riccardo C feat. Google Lyria 3 · Model: lyria-3.5 (take 5) · Genre: Stadium Rock Anthem · GHI #56
+Take chosen by the neutral Gemini name/stress clip checks (scripts/music/check_stress.py + pick_takes.py).
+
+=== Lyria prompt + lyrics (critic-approved, 8.7/10) ===
+PROMPT (style, goes before lyrics):
+Stadium glam-rock anthem with a stomp-stomp-clap arena beat and 80s hair-metal shine: it opens with only stomps, claps and a crowd, then a crunchy guitar riff, big drums, layered backing choirs, 120 BPM, major key, uplifting and hug-warm. Big, joyful male rock lead vocal in English, a whole stadium of kids and parents shouting the words in parentheses. A melodic, singable guitar solo. About 2 minutes 40 seconds. Family-friendly. The three names are Italian: "Àle" is two syllables AH-leh (stress on AH, never the English word "ale"), "Sèby" is SEH-bee (stress on SEH, two clear syllables), "Papìno" is pah-PEE-noh (stress on PEE); never sing "a-LAY" or "a-LÈ" for Àle.
+
+[Intro - stomp, stomp, clap, crowd]
+(One more game! One more game!)
+
+[Verse 1 - over stomps and claps]
+The screen says "Game Over", the music's slowing down,
+the cushions all look grumpy and the popcorn's on the ground,
+but Papìno lifts the joystick like a trophy made of gold:
+"The best part of the story is the part that's not yet told!"
+
+[Pre-Chorus - band kicks in]
+So stand up, hands up, stomp your feet with me...
+
+[Chorus - stadium choir]
+One more game! (One more game!) Àle, Sèby, Papìno!
+Win or lose, we high-five, that's the way we go!
+One more game! (One more game!) Shout it to the sky:
+nobody's a loser when we try, try, try!
+
+[Verse 2]
+We counted all the confetti and the coins we found today,
+we counted all the times we fell, and got back up to play;
+the monsters are applauding, even King Grunt cracks a grin,
+'cause the team that sticks together is the team that's gonna win!
+
+[Pre-Chorus]
+So stand up, hands up, stomp your feet with me...
+
+[Chorus]
+One more game! (One more game!) Àle, Sèby, Papìno!
+Win or lose, we high-five, that's the way we go!
+One more game! (One more game!) Shout it to the sky:
+nobody's a loser when we try, try, try!
+
+[Bridge - just stomps, claps and voices]
+Maybe not today, maybe not tonight,
+but holding hands together always feels just right.
+
+[Guitar Solo - melodic, singable]
+
+[Final Chorus - everybody, twice as loud]
+One more game! (One more game!) Àle, Sèby, Papìno!
+Win or lose, we high-five, that's the way we go!
+One more game! (One more game!) Shout it to the sky:
+nobody's a loser when we try, try, try!
+
+[Outro - shouted]
+One... more... GAME!
+
+=== Lyrics as returned by Lyria ===
+[[A0]]
+[:] (One more game! One more game!)
+[[B1]]
+[:] The screen says "Game Over", the music's slowing down,
+[:] The cushions all look grumpy and the popcorn's on the ground,
+[:] But Papino lifts the joystick like a trophy made of gold:
+[:] "The best part of the story is the part that's not yet told!"
+[[C2]]
+[:] So stand up, hands up, stomp your feet with me...
+[[D3]]
+[:] One more game! (One more game!) Ale, Seby, Papino!
+[:] Win or lose, we high-five, that's the way we go!
+[:] One more game! (One more game!) Shout it to the sky:
+[:] Nobody's a loser when we try, try, try!
+[[B4]]
+[:] We counted all the confetti and the coins we found today,
+[:] We counted all the times we fell, and got back up to play;
+[:] The monsters are applauding, even King Grunt cracks a grin,
+[:] 'Cause the team that sticks together is the team that's gonna win!
+[[C5]]
+[:] So stand up, hands up, stomp your feet with me...
+[[D6]]
+[:] One more game! (One more game!) Ale, Seby, Papino!
+[:] Win or lose, we high-five, that's the way we go!
+[:] One more game! (One more game!) Shout it to the sky:
+[:] Nobody's a loser when we try, try, try!
+[[E7]]
+[:] Maybe not today, maybe not tonight,
+[:] But holding hands together always feels just right.
+[[F8]]
+[[D9]]
+[:] One more game! (One more game!) Ale, Seby, Papino!
+[:] Win or lose, we high-five, that's the way we go!
+[:] One more game! (One more game!) Shout it to the sky:
+[:] Nobody's a loser when we try, try, try!
+[:] One more game! (One more game!) Ale, Seby, Papino!
+[:] Win or lose, we high-five, that's the way we go!
+[:] One more game! (One more game!) Shout it to the sky:
+[:] Nobody's a loser when we try, try, try!
+[[G10]]
+[:] One... More... Game!
